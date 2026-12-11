@@ -253,3 +253,98 @@ button:disabled,.muted,.silenced,.is-muted{color:var(--cc-muted)!important}
 
 /* V5.4: object rotation remains controlled by its angle property */
 .scene .sprite{transform-origin:center center}
+
+
+/* Construct Communist V5.5 — complete application palette */
+:root{
+  --cc-tabs:#474747;
+  --cc-tabs-top:#4F4F4F;
+  --cc-text:#C7C7C7;
+  --cc-muted:#F7F7F7;
+  --cc-layout:#2FCC63;
+  --cc-family-sprite:#00B1CC;
+}
+
+/* Left Properties and right Project panels */
+.panel,
+.panel.left,
+.panel.right{
+  background:#474747!important;
+  color:#C7C7C7!important;
+  border-color:#383838!important;
+}
+.panel .head,
+.panel .head.project-caption,
+.panel .sectitle,
+.panel .section-title{
+  background:#4F4F4F!important;
+  color:#C7C7C7!important;
+  border-color:#3B3B3B!important;
+}
+.panel .section,
+.panel .prop{
+  color:#C7C7C7!important;
+  border-color:#3B3B3B!important;
+}
+.panel .prop label,
+.panel .tree-row,
+.panel .search,
+.panel .hint{
+  color:#C7C7C7!important;
+}
+.panel .field,
+.panel input,
+.panel select,
+.panel .search input{
+  background:#383838!important;
+  color:#F7F7F7!important;
+  border-color:#292929!important;
+}
+
+/* Work area surrounding the layout and the layout canvas itself */
+.workspace,
+.stage{
+  background:#474747!important;
+}
+.toolbar{
+  background:#4F4F4F!important;
+  color:#C7C7C7!important;
+  border-color:#383838!important;
+}
+.toolbar button{
+  background:#474747!important;
+  color:#C7C7C7!important;
+  border-color:#383838!important;
+}
+.toolbar button.active{
+  background:#2FCC63!important;
+  color:#202820!important;
+  border-color:#2FCC63!important;
+}
+.scene{
+  background-color:#474747!important;
+  border-color:#626262!important;
+}
+
+/* Text and active project tree accents */
+html,body,.app,.workspace,.stage,.event-content{
+  color:#C7C7C7;
+}
+.tree-row.sel,
+.tree-row.selected{
+  background:#2FCC63!important;
+  color:#202820!important;
+  border-left-color:#2FCC63!important;
+}
+.tree-row .treeicon.layout,
+.tree-row .treeicon.events{
+  color:#2FCC63!important;
+}
+.tree-row.cc-family-tree-item,
+#spriteTree{
+  color:#00B1CC!important;
+}
+button:disabled,
+.muted,.silenced,.is-muted{
+  color:#F7F7F7!important;
+}
