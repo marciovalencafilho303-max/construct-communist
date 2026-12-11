@@ -1,0 +1,6 @@
+/* Referências de ícones capturadas do HAR do Construct r506-4.
+   Use arquivos SVG externos como imagens, por exemplo:
+   <img class="c3-icon" src="assets/construct/previewB.svg" alt="">
+*/
+.c3-icon{width:16px;height:16px;object-fit:contain;vertical-align:middle}
+.c3-icon.large{width:24px;height:24px}
